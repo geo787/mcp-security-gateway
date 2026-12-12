@@ -1,0 +1,22 @@
+services:
+  gateway:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      GATEWAY_BLOCK_THRESHOLD: "70"
+      GATEWAY_BREAKER_THRESHOLD: "100"
+      GATEWAY_LOCK_SECONDS: "900"
+      GATEWAY_EGRESS_ALLOWLIST: "api.internal.example.com"
+      GATEWAY_AUDIT_FILE: /var/log/gateway/audit.jsonl
+      GATEWAY_ADMIN_TOKEN: "${GATEWAY_ADMIN_TOKEN:-change-me}"
+    volumes:
+      - audit-logs:/var/log/gateway
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+
+volumes:
+  audit-logs:
