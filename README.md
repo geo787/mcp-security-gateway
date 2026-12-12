@@ -1,5 +1,16 @@
-[![CI](https://github.com/geo787/mcp-security-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/geo787/mcp-security-gateway/actions)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+## License
+
+Copyright 2026 Roberta Barba. Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE).
+
+## Author
+
+**Roberta Barba**
+Cybersecurity Analyst · PhD candidate, West University of Timișoara (UVT)
+Research: Virtual Reality and Serious Games for Inclusion and Accessibility
+
+GitHub: [@geo787](https://github.com/geo787)
+LinkedIn: [Roberta Barba](LINK-ul-TĂU-DE-LINKEDIN)
+
 # MCP Security Gateway
 
 Lightweight, low-latency security proxy for **Model Context Protocol (MCP) tool calls**. It sits between an
