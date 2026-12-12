@@ -1,3 +1,5 @@
+[![CI](https://github.com/geo787/mcp-security-gateway/actions/workflows/ci.yml/badge.svg)](https://github.com/geo787/mcp-security-gateway/actions)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 # MCP Security Gateway
 
 Lightweight, low-latency security proxy for **Model Context Protocol (MCP) tool calls**. It sits between an
